@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", from: "13.0.0"),
-        .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", exact: "4.13.0")
+        .package(url: "https://github.com/moloco/moloco-sdk-ios-spm.git", exact: "4.13.1")
     ],
     targets: [
         .target(
@@ -28,8 +28,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AppLovinMediationMolocoAdapter",
-            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/moloco-adapter/AppLovinMediationMolocoAdapter-4.13.0.0.zip",
-            checksum: "3cd1c7fd539875c4a8a09c73a5a7fbe0f072b9cb2edc3ff32215eb98d555713a"
+            url: "https://artifacts.applovin.com/ios/com/applovin/mediation/moloco-adapter/AppLovinMediationMolocoAdapter-4.13.1.0.zip",
+            checksum: "b74e6c05ce8cf441f75613221fd5da1980920008edf2feee790c1e521152e83f"
         )
     ]
 )
